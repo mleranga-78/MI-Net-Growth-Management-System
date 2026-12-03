@@ -1,0 +1,46 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Django generated files
+media/
+staticfiles/
+db.sqlite3
+*.log
+
+# React and Node.js
+node_modules/
+dist/
+build/
+coverage/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Private documents and screenshots
+*.pdf
+Documentation/Screenshots/
+
+# Oracle sensitive files
+*.ora
+*.sso
+*.p12
+*.pem
+*.key
